@@ -46,6 +46,15 @@ Karamjit's own edits to Bhanu's drafts show his spoken voice is looser and more 
 - **He uses spoken markers.** "Well,", "Now here's the interesting thing", "So, with that out of the way", "In other words", "Rather,", "so watch out for that". He uses brackets for asides ("let's not forget their water usage").
 - **He signs off with a practical pointer** to what is coming next ("targeted for launch in the first quarter of 2027, so watch out for that").
 
+## What he keeps and what he cuts (from his feedback on rewrites)
+
+- **Find the one point the public gets wrong, and correct it with research.** That is DNA's value. For example, people think taxpayers fund Malaysia's data centre boom, but foreign companies such as Google (US$15 billion, announced November 2026) pay for it.
+- **Cut niche items** that most viewers won't care about, and anything that is only a proposal and not tied to the speaker's main argument. For example, he cut MyIPO's proposed Copyright Act changes.
+- **Don't point out the obvious.** Never say "we still don't know" about details of something that has only just been announced.
+- **Treat colour as colour.** A speaker's example aimed at a particular audience (such as Gobind citing Mulu Caves to foreign creators) is context, not a main point.
+- **Get the status of things exactly right.** Distinguish launched, due, targeted, and "first concrete updates expected" (for example, NACX's first updates, hopefully pricing, are expected in Q1 2027 at best).
+- **Keep one through-line.** Every beat should serve the main argument.
+
 ## Turning it into speech (60 to 90 seconds)
 
 - About 150 to 220 spoken words. Short sentences beat long ones on camera.

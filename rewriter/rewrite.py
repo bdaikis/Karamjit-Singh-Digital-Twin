@@ -26,8 +26,12 @@ def approved_examples(limit=3):
             final = open(os.path.join(d, "final_karamjit.txt")).read().strip()
         except OSError:
             continue
+        fb_path = os.path.join(d, "karamjit_feedback_on_claude_v1.txt")
+        fb = open(fb_path).read().strip() if os.path.exists(fb_path) else ""
         out.append(f'<example name="{name}">\n<bhanu_draft>\n{draft}\n</bhanu_draft>\n'
-                   f'<karamjit_version>\n{final}\n</karamjit_version>\n</example>')
+                   f'<karamjit_version>\n{final}\n</karamjit_version>\n'
+                   + (f'<karamjit_feedback_on_an_earlier_rewrite>\n{fb}\n</karamjit_feedback_on_an_earlier_rewrite>\n' if fb else '')
+                   + '</example>')
     return "\n\n".join(out) or "None yet."
 MODEL = "claude-opus-5-5"
 

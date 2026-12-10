@@ -12,7 +12,7 @@ for r in R:
     elif re.search(r'sponsor',r['title'],re.I) or series.search(r['text']):
         m=series.search(r['text']) or re.search('sponsor',r['title'],re.I)
         src=r['text'] if series.search(r['text']) else r['title']
-        st,why='review','Mentions a sponsor: "'+src[max(0,m.start()-60):m.end()+40].replace('\n',' ').strip()+'"'
+        st,why='keep','Mentions a sponsor but is not itself sponsored (kept per Bhanu, 2026-12-10): "'+src[max(0,m.start()-60):m.end()+40].replace('\n',' ').strip()+'"'
     elif len(r['text'])<400:
         st,why='review','Very short text, may be a notice rather than an article'
     else:

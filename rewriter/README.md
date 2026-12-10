@@ -4,7 +4,8 @@ Turns a draft script (written by Bhanu) into a 60 to 90 second talking-head scri
 
 ## How it works
 
-1. `voice_profile.md` describes how Karamjit writes and argues, based on 1,233 of his own non-sponsored Digital News Asia articles.
+1. `voice_profile.md` describes how Karamjit writes and argues, based on 1,233 of his own non-sponsored Digital News Asia articles, and how he talks on camera, based on scripts he revised himself.
+   Each script he revises is saved as a pair (`draft_bhanu.txt`, `final_karamjit.txt`) in the private `approved/` folder; the three latest go into every prompt as examples, so the rewriter keeps learning from his edits.
 2. `find_passages.py` finds the passages in his past articles most relevant to the draft (BM25, opinion pieces weighted up), plus four signature opinion pieces as style anchors.
 3. `rewrite.py` builds the prompt (`prompt_template.md`) and sends it to Claude (`claude-opus-5-5`). The reply has the script, word count, a list of changes, and anything drawn from his past writing for him to confirm.
 

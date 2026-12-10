@@ -11,6 +11,24 @@ import argparse, os, sys
 from find_passages import load, rank, signature, DEFAULT_CORPUS
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+# Pairs of Bhanu's draft and Karamjit's own revision, one folder per script
+# (draft_bhanu.txt, final_karamjit.txt). Kept private, outside this repo.
+APPROVED_DIR = os.environ.get("KARAMJIT_APPROVED", "/mnt/project-files/karamjit-articles/approved")
+
+def approved_examples(limit=3):
+    if not os.path.isdir(APPROVED_DIR):
+        return "None yet."
+    out = []
+    for name in sorted(os.listdir(APPROVED_DIR), reverse=True)[:limit]:
+        d = os.path.join(APPROVED_DIR, name)
+        try:
+            draft = open(os.path.join(d, "draft_bhanu.txt")).read().strip()
+            final = open(os.path.join(d, "final_karamjit.txt")).read().strip()
+        except OSError:
+            continue
+        out.append(f'<example name="{name}">\n<bhanu_draft>\n{draft}\n</bhanu_draft>\n'
+                   f'<karamjit_version>\n{final}\n</karamjit_version>\n</example>')
+    return "\n\n".join(out) or "None yet."
 MODEL = "claude-opus-5-5"
 
 def build_prompt(script, corpus, seconds=75, k=6):
@@ -21,7 +39,8 @@ def build_prompt(script, corpus, seconds=75, k=6):
     pas = "\n\n".join(f'<article title="{r["title"]}" date="{r["date"]}" url="{r["url"]}">\n' +
                       "\n\n".join(r["passages"]) + "\n</article>" for r in rank(script, corpus, k))
     words = round(seconds * 150 / 60)
-    return tpl.format(voice_profile=vp, signature=sig, passages=pas, script=script.strip(),
+    return tpl.format(voice_profile=vp, signature=sig, passages=pas, approved=approved_examples(),
+                      script=script.strip(),
                       seconds=seconds, min_words=words - 25, max_words=words + 25)
 
 def rewrite(prompt):

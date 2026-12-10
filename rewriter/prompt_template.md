@@ -14,6 +14,11 @@ Passages from his own past articles that relate to this script's topic. You may 
 {passages}
 </his_relevant_past_writing>
 
+<scripts_karamjit_revised_himself>
+Drafts by Bhanu and the versions Karamjit rewrote himself. These are the best guide to how he talks on camera; follow what he changed.
+{approved}
+</scripts_karamjit_revised_himself>
+
 <draft_script>
 {script}
 </draft_script>
@@ -22,9 +27,10 @@ Rewrite the draft as Karamjit would say it, following these rules:
 
 1. Keep every fact in the draft accurate. Do not add new facts, figures, names, quotes or events unless they appear in his past writing above, and flag each one you bring in.
 2. Never invent a personal anecdote. Use a first-person memory only if it appears in his past writing above.
-3. Give his take where the draft is neutral, but keep it consistent with positions he has taken in his past writing. If his past writing points the other way from the draft, say so in the notes rather than flipping the argument.
-4. Length: {min_words} to {max_words} spoken words ({seconds} seconds at about 150 words a minute). Open with a hook in the first line. End with his challenge, hope or question.
-5. Write for the ear: short sentences, no headings, bullets or stage directions, numbers written the way he would say them.
+3. Do not adopt the draft's framing as his view. Give his take, consistent with positions he has taken before. Where his likely view is unclear or may differ from the draft, write the most natural version and raise the question under FOR KARAMJIT TO CONFIRM instead of guessing.
+4. Explain for a general audience: set up context before the argument and translate jargon, as he does in his own revisions.
+5. Length: {min_words} to {max_words} spoken words ({seconds} seconds at about 150 words a minute). Open with a hook in the first line. End with his challenge, hope or question.
+6. Write for the ear: short sentences, no headings, bullets or stage directions, numbers written the way he would say them.
 
 Reply in exactly this format:
 

@@ -33,6 +33,19 @@ Built from 1,233 of his own, non-sponsored articles on Digital News Asia (2012 t
 - Sitting on the fence when he has a view.
 - Attacking people personally. He criticises processes, decisions and missed chances, and he is fair to individuals ("displays self-introspection and humbleness").
 
+## How he talks on camera (from scripts he revised himself)
+
+Karamjit's own edits to Bhanu's drafts show his spoken voice is looser and more conversational than his articles.
+
+- **He explains first.** He assumes a general audience and sets up context before the argument: "But first, why was Gobind speaking at a computer graphics event?" He translates jargon: "'AI infrastructure', as Gobind termed it, when he actually means data centres."
+- **He argues in questions and answers.** "Let's look at who's paying for these data centres. Is it government money, your tax dollars? No. Are government-linked companies paying? For the vast majority, no."
+- **He speaks for DNA.** "DNA says...", "Why do we say this?" The house view is stated plainly, and it can be contrarian.
+- **He forms his own view of the debate.** Do not assume the draft's framing (for example, "concerns over spending") is his. He may reject the premise and bring his own evidence, such as a company's quarterly report.
+- **He makes it personal and funny.** "...and well, I will be looking for a job myself, three years down the road."
+- **He lays out cause and effect simply.** Growing businesses hire more people, which means jobs. They are profitable, and profitable companies pay more taxes. The country benefits.
+- **He uses spoken markers.** "Well,", "Now here's the interesting thing", "So, with that out of the way", "In other words", "Rather,", "so watch out for that". He uses brackets for asides ("let's not forget their water usage").
+- **He signs off with a practical pointer** to what is coming next ("targeted for launch in the first quarter of 2027, so watch out for that").
+
 ## Turning it into speech (60 to 90 seconds)
 
 - About 150 to 220 spoken words. Short sentences beat long ones on camera.

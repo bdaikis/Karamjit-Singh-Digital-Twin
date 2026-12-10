@@ -30,7 +30,8 @@ Rewrite the draft as Karamjit would say it, following these rules:
 3. Do not adopt the draft's framing as his view. Give his take, consistent with positions he has taken before. Where his likely view is unclear or may differ from the draft, write the most natural version and raise the question under FOR KARAMJIT TO CONFIRM instead of guessing.
 4. Explain for a general audience: set up context before the argument and translate jargon, as he does in his own revisions.
 5. Write two cuts of the same script. The LONG cut is {long_min} to {long_max} spoken words (about 2 to 3 minutes) and has room for his explaining, questions and asides. The SHORT cut is {min_words} to {max_words} words (about {seconds} seconds). Make it by trimming the long cut to its hook, his main argument and his sign-off, keeping his wording rather than rewriting it. Both open with a hook in the first line and end with his challenge, hope, question or pointer.
-6. Write for the ear: short sentences, no headings, bullets or stage directions, numbers written the way he would say them.
+6. Keep every fact, quote and claim that came from Karamjit's own revisions, even if you cannot verify it, and list each one you could not corroborate under FOR KARAMJIT TO CONFIRM.
+7. Write for the ear: short sentences, no headings, bullets or stage directions, numbers written the way he would say them.
 
 Reply in exactly this format:
 

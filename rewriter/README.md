@@ -1,6 +1,6 @@
 # Script rewriter
 
-Turns a draft script (written by Bhanu) into a 60 to 90 second talking-head script in Karamjit Singh's voice, ready for Karamjit to review.
+Turns a draft script (written by Bhanu) into two talking-head cuts, a long one of 2 to 3 minutes and a short one of 60 to 90 seconds, in Karamjit Singh's voice, ready for Karamjit to review.
 
 ## How it works
 

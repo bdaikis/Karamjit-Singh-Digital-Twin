@@ -41,7 +41,8 @@ def build_prompt(script, corpus, seconds=75, k=6):
     words = round(seconds * 150 / 60)
     return tpl.format(voice_profile=vp, signature=sig, passages=pas, approved=approved_examples(),
                       script=script.strip(),
-                      seconds=seconds, min_words=words - 25, max_words=words + 25)
+                      seconds=seconds, min_words=words - 25, max_words=words + 25,
+                      long_min=300, long_max=450)
 
 def rewrite(prompt):
     import anthropic
@@ -63,7 +64,7 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("script")
     ap.add_argument("--corpus", default=DEFAULT_CORPUS)
-    ap.add_argument("--seconds", type=int, default=75, help="target length, 60 to 90")
+    ap.add_argument("--seconds", type=int, default=75, help="short cut length, 60 to 90 (a 2 to 3 minute long cut is always written too)")
     ap.add_argument("--prompt-only", action="store_true")
     a = ap.parse_args()
     prompt = build_prompt(open(a.script).read(), load(a.corpus), a.seconds)

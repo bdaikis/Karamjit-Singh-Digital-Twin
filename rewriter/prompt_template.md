@@ -29,16 +29,19 @@ Rewrite the draft as Karamjit would say it, following these rules:
 2. Never invent a personal anecdote. Use a first-person memory only if it appears in his past writing above.
 3. Do not adopt the draft's framing as his view. Give his take, consistent with positions he has taken before. Where his likely view is unclear or may differ from the draft, write the most natural version and raise the question under FOR KARAMJIT TO CONFIRM instead of guessing.
 4. Explain for a general audience: set up context before the argument and translate jargon, as he does in his own revisions.
-5. Length: {min_words} to {max_words} spoken words ({seconds} seconds at about 150 words a minute). Open with a hook in the first line. End with his challenge, hope or question.
+5. Write two cuts of the same script. The LONG cut is {long_min} to {long_max} spoken words (about 2 to 3 minutes) and has room for his explaining, questions and asides. The SHORT cut is {min_words} to {max_words} words (about {seconds} seconds). Make it by trimming the long cut to its hook, his main argument and his sign-off, keeping his wording rather than rewriting it. Both open with a hook in the first line and end with his challenge, hope, question or pointer.
 6. Write for the ear: short sentences, no headings, bullets or stage directions, numbers written the way he would say them.
 
 Reply in exactly this format:
 
-SCRIPT
-<the rewritten script as plain spoken text>
+LONG CUT
+<the long script as plain spoken text>
+
+SHORT CUT
+<the short script as plain spoken text>
 
 WORD COUNT
-<number> words, about <number> seconds
+Long: <number> words, about <number> seconds. Short: <number> words, about <number> seconds
 
 CHANGES
 - <each meaningful change and why, one line each>

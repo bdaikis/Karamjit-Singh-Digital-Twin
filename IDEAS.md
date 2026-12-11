@@ -2,6 +2,15 @@
 
 A running log of ideas for the Karamjit digital twin. New ideas go at the top. Each one notes where it came from, when it would make sense, and how we'd test it.
 
+## Fully local avatar and voice, so no company holds Karamjit's likeness
+
+- **Raised by:** Bhanu, 12 December 2026, because Karamjit doesn't want to hand his data to companies if he can avoid it
+- **Status:** Parked. The test uses the smallest set of paid tools (HeyGen, plus ElevenLabs only if needed) with training opt-outs on
+- **Idea:** Run open-source voice cloning, talking-head and lip-sync models on the NVIDIA DGX Spark, so his face and voice never leave DNA's hardware.
+- **When:** After the avatar test, once we know what quality bar he accepts. Today's open models trail HeyGen on hand gestures and long, stable clips.
+- **How we'd test it:** Render the same approved script locally and add it to the blind review against the paid winner.
+- **What would make it worth switching:** Karamjit scores the local clip within a point of the paid one, and he'd post it.
+
 ## Local fine-tuned model for the script rewriter
 
 - **Raised by:** Bhanu, 10 December 2026
